@@ -218,7 +218,7 @@ All source materials are open-licensed. These derived datasets are appropriate f
 
 **Recommended citation:**
 ```
-Memoir & Personal Narrative Finetuning Datasets (2026)
+Woodland, M., Memoir & Personal Narrative Finetuning Datasets (2026)
 Compiled from MIT OpenCourseWare and Open Educational Resources
 Format: JSONL, 106 examples, ~40,000 words
 ```
