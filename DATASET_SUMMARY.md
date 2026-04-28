@@ -143,7 +143,7 @@ All files are **JSONL** (JSON Lines - one JSON object per line)
 ```
 
 ### Total Training Examples
-- **91 total JSONL entries** across all datasets
+- **184 total JSONL entries** across 17 datasets
 - Approximately **35,000+ words** of expert coaching content
 - Difficulty range: Beginner → Advanced
 - All entries include metadata for filtering/categorization
@@ -438,7 +438,7 @@ The following full-text primary source files are available in the `Canadian Reso
 ---
 
 *Dataset last updated: April 28, 2026*  
-*Total JSONL entries: ~151 across 9 documented active files*  
+*Total JSONL entries: 184 across 17 active files*  
 *Raw primary source transcripts: 8 files — 4 LAC Co-Lab (~106,300 chars) + 3 Internet Archive (~90,000 chars) + 1 VA/PTSD public domain guide*  
 *Format: JSONL (ready for direct use with OpenAI fine-tuning, Llama fine-tuning, etc.)*  
 *Canadian Resources: See `Canadian Resources/` folder — 3 LAC collection CSVs (8,531 records), 5 research guide .txt files, 1 curated catalog CSV (32 records), LAC_MASTER_INDEX.md, IA_MASTER_INDEX.md, 4 LAC Co-Lab transcript .txt files, 3 Internet Archive .txt files*  
