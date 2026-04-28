@@ -11,3 +11,4 @@
 /RESOURCE_GUIDE_EXPANSION.md
 /huggingface_push.py
 /.gitignore
+token.env
