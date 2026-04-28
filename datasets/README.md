@@ -1,3 +1,39 @@
+---
+language:
+- en
+license: cc-by-nc-sa-4.0
+task_categories:
+- feature-extraction
+- text-generation
+- text2text-generation
+tags:
+- memoir
+- ghostwriting
+- fine-tuning
+- narrative
+- coaching
+- creative-writing
+- education
+- nlp
+size_categories:
+- n<1K
+dataset_info:
+  features:
+  - name: messages
+    sequence:
+    - name: role
+      dtype: string
+    - name: content
+      dtype: string
+  - name: metadata
+    type:
+      topic: string
+      category: string
+      difficulty: string
+      coach_elements: string
+      technique_elements: string
+---
+
 # Memoir & Personal Narrative Finetuning Datasets
 
 **Complete collection of JSONL datasets for training LLMs on memoir/personal narrative coaching and writing instruction**
