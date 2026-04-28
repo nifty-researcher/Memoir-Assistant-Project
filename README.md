@@ -197,14 +197,32 @@ The datasets embed these coaching approaches:
 4. Combine datasets as needed and fine-tune your model
 5. For custom extensions, review `generate_jsonl_extended.py` as a template
 
-## Questions or Feedback?
+## Contact & Attribution
 
-For issues with the datasets or suggestions for expansion:
-- Check DATASET_SUMMARY.md for detailed source information
+**Dataset compiled:** April 2026  
+**Format:** JSONL (industry standard)  
+**Total size:** ~278KB  
+**Entries:** 106 complete training examples  
+
+**Sources:** Open Educational Resources (CC-licensed)
+- MIT OpenCourseWare
+- Open Oregon Educational Resources  
+- Open SUNY Textbooks
+- LibreTexts OpenStax
 
 ---
 
-**Last updated:** April 28, 2026  
-**Total entries:** 184 JSONL training examples across 17 files  
-**Raw material:** 8 primary source transcripts + 7 pedagogy textbooks  
-**Format:** JSONL (ready for OpenAI, Anthropic, and other fine-tuning APIs)
+## License
+
+All source materials are open-licensed. These derived datasets are appropriate for training machine learning models under the same open-license frameworks.
+
+**Recommended citation:**
+```
+Memoir & Personal Narrative Finetuning Datasets (2026)
+Compiled from MIT OpenCourseWare and Open Educational Resources
+Format: JSONL, 106 examples, ~40,000 words
+```
+
+---
+
+**Ready to use. Start training.**
