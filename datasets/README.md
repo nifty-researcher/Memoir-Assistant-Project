@@ -3,9 +3,8 @@ language:
 - en
 license: cc-by-nc-sa-4.0
 task_categories:
-- feature-extraction
+- summarization
 - text-generation
-- text2text-generation
 tags:
 - memoir
 - ghostwriting
