@@ -1,4 +1,5 @@
 /.continue
+/.vscode
 /Bestsellers the Memoir
 /Building Better Datasets.pdf
 /Canadian Resources
@@ -8,3 +9,5 @@
 /Popular Narrative Masterminds
 /Resource Rules.md
 /RESOURCE_GUIDE_EXPANSION.md
+/huggingface_push.py
+/.gitignore

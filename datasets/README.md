@@ -6,7 +6,7 @@
 
 ## Quick Summary
 
-**8 specialized JSONL datasets | 117 total training examples | ~50,000+ words**
+**Total JSONL entries: 184 across 17 active filess**
 
 All files are ready for use with:
 - OpenAI fine-tuning API
@@ -36,7 +36,7 @@ All files are ready for use with:
 
 ---
 
-### 2. **memoir_ghostwriting_comprehensive.jsonl** (9 examples) ⭐ NEW
+### 2. **memoir_ghostwriting_comprehensive.jsonl** (9 examples) 
 **Focus:** Hybrid approach - writing techniques + coaching questions  
 **Teaching method:** Explains a technique, then asks coaching questions for application  
 
@@ -128,7 +128,7 @@ All files are ready for use with:
 
 ---
 
-### 6. **memoir_personal_narrative_coaching.jsonl** (6 examples) ⭐ NEW
+### 6. **memoir_personal_narrative_coaching.jsonl** (6 examples) 
 **Focus:** Personal narrative specific coaching + techniques  
 **Teaching method:** Questions + guidance specific to personal narrative form  
 **Source:** From Writing a Personal Narrative textbooks  
@@ -145,7 +145,7 @@ All files are ready for use with:
 
 ---
 
-### 7. **memoir_bestsellers_analysis.jsonl** (6 examples) ⭐ NEW
+### 7. **memoir_bestsellers_analysis.jsonl** (6 examples) 
 **Focus:** Literature analysis of published memoirs + application to student writing  
 **Teaching method:** Close reading of canonical memoirs with guidance on applying techniques  
 **Source:** MIT OpenCourseWare - Bestsellers: The Memoir (21L.310), taught by Dr. Wyn Kelley
@@ -170,7 +170,7 @@ All files are ready for use with:
 
 ---
 
-### 8. **composing_your_life_self_exploration.jsonl** (5 examples) ⭐ NEW
+### 8. **composing_your_life_self_exploration.jsonl** (5 examples) 
 **Focus:** Self-exploration through multiple media (writing, photography, visual art)  
 **Teaching method:** Guided exercises and coaching questions for identity exploration  
 **Source:** MIT OpenCourseWare - Composing Your Life: Exploration of Self through Visual Arts and Writing (ES.240), taught by Graham Gordon Ramsay and Dr. Holly Sweet
